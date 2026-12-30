@@ -2,8 +2,8 @@
 <h3 align="center">cybersec student + CTF player</h3>
 
 <p align="center">
-  <a href="https://clswhre.neocities.org/">🌐 Website</a> ·
-  <a href="https://clswhre.github.io/">📝 Blog (WIP)</a>
+  <a href="https://clswhre.neocities.org/"> Website</a> ·
+  <a href="https://clswhre.github.io/"> Blog (WIP)</a>
 </p>
 
 ---
